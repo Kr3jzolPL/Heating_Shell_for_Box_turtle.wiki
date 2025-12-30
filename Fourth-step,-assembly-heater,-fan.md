@@ -1,0 +1,1 @@
+Screw back 2 screws on bottom of heater, fan the wires should be guided like in photo
