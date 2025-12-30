@@ -6,6 +6,8 @@ This section will explain to you how macros works
 <img width="329" height="360" alt="Screenshot_5" src="https://github.com/user-attachments/assets/c3086a66-4e23-4d0c-9c3c-67b54fae43f2" />
 
 - When you will press send, the heater will heat to desired temp here will be 80C, the temp in chamber will rise to 40C then timer will start, after 6H of drying the heaters turns off
+- All status are printed in console, timer temp etc, Also you should see messages in top left corner about status " 
+
 
 - The heating function can be turn off at any time using "Cancel Heat Soak" Macro
 
