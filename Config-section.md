@@ -6,6 +6,7 @@
 - Edit config with your canbus_uuid
 - Check Config and edit according to your setup, save if you are happy with results
 - Do a pid test for 80C
+- Edit config with your pid results, save your config and press firmware restart
 - In Macros page, search for new macros, there should be 
 <img width="684" height="505" alt="Screenshot_1" src="https://github.com/user-attachments/assets/d58a0486-f90d-4cc7-a583-1cb44eeb78ee" />
 <img width="668" height="326" alt="Screenshot_2" src="https://github.com/user-attachments/assets/60e560ad-103d-47ed-bf86-3906415bfccc" />
