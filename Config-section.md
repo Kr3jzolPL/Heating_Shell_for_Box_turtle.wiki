@@ -20,6 +20,6 @@
 
 
 **How to get more power from your heater ?**
-- If you want to heat up faster, you will need to change from max_power: 0.50 to bigger number, be aware that you will need to do another pid_calibration, also i highly recommend to be near your printer if thing go in bad way and don't hesitate to press emergency stop, the config is setup to throw an error and make klipper shutdown if temps exceeds 110C
+- If you want to heat up faster, you will need to change from max_power: 0.50 to bigger number, be aware that you will need to do another pid_calibration, also i highly recommend to be near your printer if things go in bad way and don't hesitate to press emergency stop, the config is setup to throw an error and make klipper shutdown if temps exceeds 110C
 
 verify_heater is also modified in order to prevent any shutdown if the heater have troubles to get to the temps in given time, be free to modify it or delete this config section
