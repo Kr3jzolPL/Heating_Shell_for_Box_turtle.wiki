@@ -1,1 +1,0 @@
-Remove 2 remaining screws, insert the thermistor like in photo, the wires should be guided in same side as heater power wires and fan wires 
